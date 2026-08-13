@@ -1,6 +1,8 @@
 # Dependencies
 node_modules/
 backend/node_modules/
+# 根 lockfile 不入库（可经 npm install 重新生成；后端用自己独立的 backend/package-lock.json）
+/package-lock.json
 
 # Build outputs
 dist/
