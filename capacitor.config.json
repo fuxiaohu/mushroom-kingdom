@@ -1,0 +1,12 @@
+{
+  "appId": "com.mushroom.kingdom",
+  "appName": "蘑菇王国",
+  "webDir": "dist-app",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}

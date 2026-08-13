@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: mushroom-kingdom
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/time
+    envVars:
+      - key: PORT
+        value: "8788"
+      # 重要：用固定值，否则更换服务后已登录的 token 会全部失效
+      - key: JWT_SECRET
+        sync: false
+    # 持久卷：相册/数据存这里才不会因为重启丢失（Render 磁盘为付费项，约 $0.25/GB·月）
+    disks:
+      - name: mushroom-data
+        mountPath: /data
+        sizeGB: 1

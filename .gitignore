@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Build outputs
+dist/
+dist-*/
+dist-app/
+*.tsbuildinfo
+
+# Local env (contains API base / may contain secrets)
+.env.app
+.env
+.env.local
+
+# Android (kept local: binary launcher icons + gradle-wrapper.jar; APK built locally)
+android/
+
+# Privacy: user accounts data & uploaded photos
+backend/data/
+backend/uploads/
+
+# Python venv (SOE speech-eval server)
+server/venv/
+
+# TLS certs / keys
+.certs/
+
+# Dev artifacts
+mobile_qr.png
+sim*.mjs
+sim*.cjs
+sim2.mjs
+sim3.mjs
+diag.cjs
+vite.config.d.ts
+*.timestamp-*.mjs
+
+# WorkBuddy internal
+.workbuddy/
+
+# Logs
+*.log

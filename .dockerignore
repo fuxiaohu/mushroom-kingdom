@@ -1,0 +1,9 @@
+backend/node_modules
+backend/data
+backend/uploads
+node_modules
+.git
+.gitignore
+dist-app
+android
+*.log

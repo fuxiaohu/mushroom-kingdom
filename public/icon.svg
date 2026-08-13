@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#E52521"/>
+  <!-- 帽檐 -->
+  <ellipse cx="256" cy="200" rx="150" ry="60" fill="#fff"/>
+  <!-- 帽顶 -->
+  <path d="M120 200c0-90 60-150 136-150s136 60 136 150H120Z" fill="#E52521"/>
+  <!-- 帽点 -->
+  <circle cx="200" cy="150" r="26" fill="#fff"/>
+  <circle cx="312" cy="135" r="22" fill="#fff"/>
+  <circle cx="350" cy="175" r="18" fill="#fff"/>
+  <!-- 蘑菇脸 -->
+  <circle cx="256" cy="330" r="92" fill="#fff"/>
+  <circle cx="226" cy="320" r="14" fill="#2B2B2B"/>
+  <circle cx="286" cy="320" r="14" fill="#2B2B2B"/>
+  <path d="M226 356q30 28 60 0" stroke="#E52521" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <!-- 金币 -->
+  <circle cx="400" cy="400" r="46" fill="#FBD000" stroke="#caa000" stroke-width="6"/>
+  <text x="400" y="418" font-size="48" font-weight="900" text-anchor="middle" fill="#caa000">$</text>
+</svg>
