@@ -1,9 +1,9 @@
 # 手写 TC3-HMAC-SHA256 签名，调 cam.GetUserAppId 查询真实 AppID
-import hashlib, hmac, json, time
+import hashlib, hmac, json, time, os
 from urllib import request
 
-SECRET_ID = "***REMOVED***"
-SECRET_KEY = "***REMOVED***"
+SECRET_ID = os.environ.get("TENCENT_SECRET_ID", "")
+SECRET_KEY = os.environ.get("TENCENT_SECRET_KEY", "")
 
 service = "cam"
 host = "cam.tencentcloudapi.com"

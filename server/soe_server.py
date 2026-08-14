@@ -29,12 +29,13 @@ import re
 
 from urllib.parse import quote
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import os
 import websocket  # websocket-client
 
-# ===== 凭证（子账号 fuxiaohu01，已授权 soe:*）=====
+# ===== 凭证（子账号 fuxiaohu01，已授权 soe:*；从环境变量读取，勿硬编码）=====
 APPID = "1465960614"
-SECRET_ID = "***REMOVED***"
-SECRET_KEY = "***REMOVED***"
+SECRET_ID = os.environ.get("TENCENT_SECRET_ID", "")
+SECRET_KEY = os.environ.get("TENCENT_SECRET_KEY", "")
 
 PORT = 8787
 SOE_WS_HOST = "soe.cloud.tencent.com"

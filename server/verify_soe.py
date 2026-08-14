@@ -1,11 +1,12 @@
 # 智聆口语评测（新版）握手验证：确认密钥有效 + 服务已开通
 import json, time, base64, hmac, hashlib, random, uuid
 from urllib.parse import quote
+import os
 import websocket  # websocket-client
 
 APPID = "1465960614"
-SECRET_ID = "***REMOVED***"
-SECRET_KEY = "***REMOVED***"
+SECRET_ID = os.environ.get("TENCENT_SECRET_ID", "")
+SECRET_KEY = os.environ.get("TENCENT_SECRET_KEY", "")
 
 def build_url(ref_text="hello"):
     ts = int(time.time())
